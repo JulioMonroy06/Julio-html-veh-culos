@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Formulario de ingreso</h1>
+<form action="#" method= "POST">
+    <label for="Propietario">Propietario</label>
+    <input type="text" name="nombre" placeholder="Tu nombre" required>
+    <br>
+</form>
+    <br>
+<form action="#" method= "GET">
+    <label for="Placa" placeholder= "Placa" aria-required="">Placa</label>
+    <input type="text" name="Numero" required>
+    <br>
+</form>
+<br>
+<label for="marcas"> Selecciona tu marca</label>
+<select name="marcas" id="">
+    <option value=" " disabled selected> Selecciona una opcion</option>
+    <option value="">BMW</option>
+    <option value=""> HYUNDAI</option>
+    <option value=""> CHEVROLET</option>
+</select>
+<br>
+<br>
+<label for="modelo">Modelo</label>
+<input type="text" name="modelo" placeholder="Modelo del carro" required>
+<!--OPCIONES-->
+<hr>
+<label for="tipo de servicio">Tipo de servicio</label>
+<br>
+<input type="radio" name="aceite"> Cambio de aceite
+<br>
+<input type="radio" name="frenos"> Revision de frenos
+<br>    
+<input type="radio" name="motor"> Revision de motor
+<hr>    
+<label for="Servicios">Servicios</label>
+<br>
+<input type="radio" name="publico"> Publico 
+<input type="radio" name="Privado"> Privado
+<br>
+<br>    
+<button type="submit">Enviar</button>
+</body>
+</html>
